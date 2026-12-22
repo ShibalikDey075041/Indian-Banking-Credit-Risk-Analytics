@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+.DS_Store
+
+data/source/
+data/derived/
+outputs/
