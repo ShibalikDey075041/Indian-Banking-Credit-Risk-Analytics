@@ -1,5 +1,10 @@
 # Indian Banking Credit Risk & Funding Analytics
 
+## New: Observed next-month credit-card default
+
+[**Model extension and evaluation report**](default_model_report.md) — 30,000 documented historical Taiwanese credit-card accounts; 6,000 held-out records. Histogram gradient boosting selected on validation: test ROC-AUC 0.782, recall 80.8%, precision 33.5%, and hypothetical review rate 53.3%. See the [Python pipeline](default_model.py) and [evaluation chart](default_model_results.png). No raw borrower-level data are redistributed. This is a separate international benchmark; the original German risk-label analysis below is preserved and is not directly comparable.
+
+
 An AI-assisted portfolio case study combining official Indian banking statistics, credit-risk modelling, SQL analytics and financial stress testing. Prepared for Shibalik Dey (PGDM Business Data Analytics, FORE School of Management).
 
 > **Research question:** How can a bank balance credit expansion, asset quality and funding cost?
