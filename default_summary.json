@@ -1,0 +1,160 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+  "source_archive_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+  "records": 30000,
+  "defaults": 6636,
+  "default_rate": 0.2212,
+  "missing_financial_cells": 0,
+  "extra_matching_financial_profiles": 817,
+  "features": [
+    "LIMIT_BAL",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "seed": 75041,
+  "splits": {
+    "train": {
+      "records": 17998,
+      "defaults": 3981,
+      "rate": 0.22119124347149682
+    },
+    "validation": {
+      "records": 6002,
+      "defaults": 1328,
+      "rate": 0.22125958013995334
+    },
+    "test": {
+      "records": 6000,
+      "defaults": 1327,
+      "rate": 0.22116666666666668
+    }
+  },
+  "validation": [
+    {
+      "model": "Histogram gradient boosting",
+      "n": 6002,
+      "defaults": 1328,
+      "threshold": 0.14,
+      "roc_auc": 0.7751491363399682,
+      "average_precision": 0.546143843213411,
+      "brier": 0.1367420255033959,
+      "log_loss": 0.4338325946121195,
+      "precision": 0.33613445378151263,
+      "recall": 0.8132530120481928,
+      "specificity": 0.5436456996148908,
+      "review_rate": 0.5353215594801732,
+      "tn": 2541,
+      "fp": 2133,
+      "fn": 248,
+      "tp": 1080,
+      "illustrative_cost": 3373
+    },
+    {
+      "model": "Logistic regression",
+      "n": 6002,
+      "defaults": 1328,
+      "threshold": 0.23,
+      "roc_auc": 0.7118933854803038,
+      "average_precision": 0.49550977752904457,
+      "brier": 0.14695051547481816,
+      "log_loss": 0.47139262855349406,
+      "precision": 0.4197662061636557,
+      "recall": 0.5948795180722891,
+      "specificity": 0.766367137355584,
+      "review_rate": 0.31356214595134957,
+      "tn": 3582,
+      "fp": 1092,
+      "fn": 538,
+      "tp": 790,
+      "illustrative_cost": 3782
+    }
+  ],
+  "test": {
+    "model": "Histogram gradient boosting",
+    "n": 6000,
+    "defaults": 1327,
+    "threshold": 0.14,
+    "roc_auc": 0.7820733708741603,
+    "average_precision": 0.5509243311809541,
+    "brier": 0.13432666642984803,
+    "log_loss": 0.42830907312357497,
+    "precision": 0.3354192740926158,
+    "recall": 0.8078372268274303,
+    "specificity": 0.5454739995720094,
+    "review_rate": 0.5326666666666666,
+    "tn": 2549,
+    "fp": 2124,
+    "fn": 255,
+    "tp": 1072,
+    "illustrative_cost": 3399
+  },
+  "quintile_cutoffs_from_validation": [
+    0.08241013791798625,
+    0.12219710715652383,
+    0.17761761538906629,
+    0.31438030136091194
+  ],
+  "base_cost": {
+    "all_non_default": 6635,
+    "all_flagged": 4673,
+    "constant_train_rate_brier": 0.17225197282624152
+  },
+  "risk_bands": [
+    {
+      "band": 1,
+      "accounts": 1151,
+      "defaults": 65,
+      "observed_default_rate": 0.05647263249348393,
+      "mean_score": 0.06296741783400839
+    },
+    {
+      "band": 2,
+      "accounts": 1217,
+      "defaults": 119,
+      "observed_default_rate": 0.09778142974527526,
+      "mean_score": 0.10042595671636326
+    },
+    {
+      "band": 3,
+      "accounts": 1293,
+      "defaults": 196,
+      "observed_default_rate": 0.15158546017014696,
+      "mean_score": 0.14881947831006162
+    },
+    {
+      "band": 4,
+      "accounts": 1216,
+      "defaults": 294,
+      "observed_default_rate": 0.24177631578947367,
+      "mean_score": 0.23772689609539904
+    },
+    {
+      "band": 5,
+      "accounts": 1123,
+      "defaults": 653,
+      "observed_default_rate": 0.5814781834372217,
+      "mean_score": 0.5672240631326998
+    }
+  ],
+  "software": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}
