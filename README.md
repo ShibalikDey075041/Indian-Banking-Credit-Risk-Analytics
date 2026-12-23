@@ -1,5 +1,13 @@
 # Indian Banking Credit Risk & Funding Analytics
 
+## Interactive executive dashboard
+
+[**Open the executive dashboard**](https://shibalikdey075041.github.io/Indian-Banking-Credit-Risk-Analytics/) · [Standalone HTML](index.html) · [Dashboard documentation](executive_dashboard_report.md)
+
+Five interactive views: historical asset quality, bank funding, observed-default model evaluation, illustrative ECL stress scenarios, and data verification. Includes bank-group and year filters, CSV exports and a scenario calculator. The dashboard embeds the 119-record Atlas-verified aggregate snapshot; it is not a live database connection.
+
+
+
 ## MongoDB Atlas integration — live verified
 
 The dedicated portfolio database contains **119 aggregate records across six collections**. All records reconcile to the reproducible seed, all six supporting indexes were verified, and all seven live analytical pipelines match independent offline calculations. No group repository, academic database or borrower-level records were modified.
