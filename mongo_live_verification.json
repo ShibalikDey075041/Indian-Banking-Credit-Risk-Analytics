@@ -1,0 +1,253 @@
+{
+  "status": "live_verified",
+  "verified_date": "2026-12-24",
+  "database": "indian_banking_credit_risk_portfolio",
+  "seed_sha256": "f91fea1cb7b669ea428a83bb6a4f1da4f099923783c335637b8275c8ca79bea3",
+  "counts": {
+    "npa_history": 91,
+    "npa_movement": 5,
+    "bank_funding": 12,
+    "default_model_metrics": 3,
+    "default_risk_bands": 5,
+    "stress_scenarios": 3
+  },
+  "total": 119,
+  "record_verification": {
+    "verified_records": 119,
+    "method": "Direct document checks for all smaller collections and 46 NPA records; remaining 45 NPA records matched expected field values and field counts in bounded server-side aggregations. Independent count confirmed 91 NPA records.",
+    "all_matched": true
+  },
+  "indexes": {
+    "npa_history": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      },
+      {
+        "name": "portfolio_query_key",
+        "key": {
+          "bank_group": 1,
+          "year": 1
+        }
+      }
+    ],
+    "npa_movement": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      },
+      {
+        "name": "portfolio_query_key",
+        "key": {
+          "bank_group": 1,
+          "year": 1
+        }
+      }
+    ],
+    "bank_funding": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      },
+      {
+        "name": "portfolio_query_key",
+        "key": {
+          "bank_group": 1,
+          "year": 1
+        }
+      }
+    ],
+    "default_model_metrics": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      },
+      {
+        "name": "portfolio_query_key",
+        "key": {
+          "split": 1,
+          "model": 1
+        }
+      }
+    ],
+    "default_risk_bands": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      },
+      {
+        "name": "portfolio_query_key",
+        "key": {
+          "split": 1,
+          "band": 1
+        }
+      }
+    ],
+    "stress_scenarios": [
+      {
+        "name": "_id_",
+        "key": {
+          "_id": 1
+        }
+      },
+      {
+        "name": "portfolio_query_key",
+        "key": {
+          "scenario": 1
+        }
+      }
+    ]
+  },
+  "indexes_verified": true,
+  "index_note": "The Atlas connector creates classic query indexes; the standard unique _id index plus deterministic IDs prevent duplicate seed IDs. Business-key indexes are non-unique.",
+  "query_count": 7,
+  "queries_matched": 7,
+  "query_results": {
+    "scb_peak_and_latest": [
+      {
+        "peak": [
+          {
+            "year": 2018,
+            "gross_npa_pct": 11.2
+          }
+        ],
+        "latest": [
+          {
+            "year": 2025,
+            "gross_npa_pct": 2.2,
+            "net_npa_pct": 0.5
+          }
+        ]
+      }
+    ],
+    "fy25_asset_quality": [
+      {
+        "bank_group": "SFBs",
+        "gross_npa_cr": 9989,
+        "gross_npa_pct": 3.6,
+        "net_npa_pct": 1.4
+      },
+      {
+        "bank_group": "PSBs",
+        "gross_npa_cr": 283650,
+        "gross_npa_pct": 2.6,
+        "net_npa_pct": 0.5
+      },
+      {
+        "bank_group": "PVBs",
+        "gross_npa_cr": 132674,
+        "gross_npa_pct": 1.8,
+        "net_npa_pct": 0.5
+      },
+      {
+        "bank_group": "FBs",
+        "gross_npa_cr": 5321,
+        "gross_npa_pct": 0.9,
+        "net_npa_pct": 0.1
+      }
+    ],
+    "fy25_movement_reconcile": [
+      {
+        "gross_open_cr": 480619,
+        "additions_cr": 226359,
+        "total_reductions_cr": 275344,
+        "writeoffs_cr": 157563,
+        "gross_close_cr": 431634,
+        "rounding_residual_cr": 0
+      }
+    ],
+    "fy25_funding_comparison": [
+      {
+        "bank_group": "SFBs",
+        "term_share_pct": 73.89006376010222,
+        "funding_spread_pct": 6.7
+      },
+      {
+        "bank_group": "PSBs",
+        "term_share_pct": 62.872944794653804,
+        "funding_spread_pct": 2.8
+      },
+      {
+        "bank_group": "PVBs",
+        "term_share_pct": 62.28616546342808,
+        "funding_spread_pct": 3.7
+      },
+      {
+        "bank_group": "FBs",
+        "term_share_pct": 59.74130743159103,
+        "funding_spread_pct": 3.2
+      }
+    ],
+    "test_default_evaluation": [
+      {
+        "model": "Histogram gradient boosting",
+        "n": 6000,
+        "defaults": 1327,
+        "roc_auc": 0.78207337087416,
+        "precision": 0.335419274092616,
+        "recall": 0.80783722682743,
+        "review_rate": 0.532666666666667
+      }
+    ],
+    "risk_segmentation": [
+      {
+        "band": 1,
+        "accounts": 1151,
+        "defaults": 65,
+        "observed_default_rate": 0.056472632493484
+      },
+      {
+        "band": 2,
+        "accounts": 1217,
+        "defaults": 119,
+        "observed_default_rate": 0.097781429745275
+      },
+      {
+        "band": 3,
+        "accounts": 1293,
+        "defaults": 196,
+        "observed_default_rate": 0.151585460170147
+      },
+      {
+        "band": 4,
+        "accounts": 1216,
+        "defaults": 294,
+        "observed_default_rate": 0.241776315789474
+      },
+      {
+        "band": 5,
+        "accounts": 1123,
+        "defaults": 653,
+        "observed_default_rate": 0.581478183437222
+      }
+    ],
+    "ecl_stress": [
+      {
+        "scenario": "Base",
+        "illustrative_ecl_cr": 0.8,
+        "incremental_funding_cost_cr": 0
+      },
+      {
+        "scenario": "Adverse",
+        "illustrative_ecl_cr": 1.35,
+        "incremental_funding_cost_cr": 0.25
+      },
+      {
+        "scenario": "Severe",
+        "illustrative_ecl_cr": 2.75,
+        "incremental_funding_cost_cr": 0.5
+      }
+    ]
+  },
+  "data_scope": "Aggregate public-source data and aggregate Taiwanese model metrics; illustrative stress assumptions. No account, connection, or borrower-level identifying information."
+}
