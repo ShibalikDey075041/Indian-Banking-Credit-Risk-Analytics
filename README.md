@@ -1,5 +1,14 @@
 # Indian Banking Credit Risk & Funding Analytics
 
+## MongoDB Atlas integration — live verified
+
+The dedicated portfolio database contains **119 aggregate records across six collections**. All records reconcile to the reproducible seed, all six supporting indexes were verified, and all seven live analytical pipelines match independent offline calculations. No group repository, academic database or borrower-level records were modified.
+
+- [Integration guide and reproducible commands](mongo_integration.md)
+- [Live Atlas verification evidence](mongo_live_verification.json)
+
+
+
 ## Historical NPA analysis and verification
 
 [**21-year RBI NPA analysis (FY2005–FY2025)**](npa_history_report.md) — 91 official bank-group/year observations, 30/30 FY2025 movement and closing-balance fields reconciled within ₹0.5 crore, and 160/182 historical closing balances reconciled within ₹1 crore. SCB gross NPA ratio declined from 11.2% in FY2018 to 2.2% in FY2025. See the [reproducible analysis](npa_history.py), [official source snapshot](npa_rbi_history.csv), and [charts](npa_history_results.png). Historical discrepancies are explicitly flagged; original workbook and detailed private audit excluded.
