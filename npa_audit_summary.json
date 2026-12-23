@@ -1,0 +1,43 @@
+{
+  "official_records": 91,
+  "years": 21,
+  "period": "FY2005\u2013FY2025",
+  "latest_provisional": true,
+  "peak_scb_year": 2018,
+  "peak_scb_gross_ratio_pct": 11.2,
+  "latest_scb_gross_ratio_pct": 2.2,
+  "latest_scb_net_ratio_pct": 0.5,
+  "scb_gross_npa_decline_since_peak_pct": 58.48391667043386,
+  "latest_sfb_gross_yoy_pct": 78.69409660107334,
+  "gross_reported_ratio_deviation_gt_0_15pp": 0,
+  "net_reported_ratio_deviation_gt_0_15pp": 0,
+  "private_workbook_audit": {
+    "reconstructed_rows": 93,
+    "legacy_psb_rows_recovered": 13,
+    "numeric_missing_cells": 6,
+    "gross_closing_status": {
+      "within_1cr": 82,
+      "difference_gt_1cr": 9,
+      "not_covered": 2
+    },
+    "net_closing_status": {
+      "within_1cr": 78,
+      "difference_gt_1cr": 13,
+      "not_covered": 2
+    },
+    "latest_2014_25_gross_status": {
+      "within_1cr": 53,
+      "difference_gt_1cr": 2,
+      "not_covered": 2
+    },
+    "latest_2014_25_net_status": {
+      "within_1cr": 53,
+      "difference_gt_1cr": 2,
+      "not_covered": 2
+    },
+    "flow_complete_rows": 87,
+    "flow_residual_within_1cr": 85,
+    "fy25_flow_fields_compared": 30,
+    "fy25_flow_fields_within_half_cr": 30
+  }
+}

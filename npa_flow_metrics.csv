@@ -1,0 +1,6 @@
+year,bank_group,prior_close_cr,gross_open_cr,additions_cr,total_reductions_cr,recovered_cr,upgraded_cr,writeoffs_cr,gross_close_cr,net_prior_close_cr,net_close_cr,source,official_flow_rounding_residual_cr,official_break_cr,reduction_components_residual_cr
+2025,PSBs,339541,339541,82762,138653,33630,13847,91176,283650,72544,55634,RBI Trend and Progress 2024-25 Table IV.9,0,0,0
+2025,PVBs,129164,129164,121735,118224,29320,30360,58544,132674,31594,35069,RBI Trend and Progress 2024-25 Table IV.9,1,0,0
+2025,FBs,6523,6523,7256,8458,2779,3322,2357,5321,812,776,RBI Trend and Progress 2024-25 Table IV.9,0,0,0
+2025,SFBs,5590,5391,14607,10009,1963,2559,5486,9989,1796,3910,RBI Trend and Progress 2024-25 Table IV.9,0,-199,-1
+2025,SCBs,480818,480619,226359,275344,67693,50087,157563,431634,106745,95388,RBI Trend and Progress 2024-25 Table IV.9,0,-199,-1
