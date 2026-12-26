@@ -1,5 +1,24 @@
 # Indian Banking Credit Risk & Funding Analytics
 
+## Native MongoDB Charts — executive dashboard (completed)
+
+[**Open the native MongoDB Atlas Charts dashboard**](https://charts.mongodb.com/charts-project-0-gsnampc/dashboards/aa833c69-c107-4813-b7f3-bbd061e6ace0) (requires authorised Atlas access). For an unrestricted recruiter-facing view, use the public executive dashboard in the next section.
+
+Seven native charts were saved and verified on 26 December 2026. They connect to the dedicated portfolio database and use all six aggregate collections (119 records), rather than exposing individual borrower records.
+
+| Visualisation | Atlas collection | Scope |
+| --- | --- | --- |
+| Gross NPA ratio history | `npa_history` | FY2005–FY2025 bank-group trends |
+| FY2025 gross NPA peer comparison | `npa_history` | Comparable peer groups; SCB aggregate excluded |
+| NPA recoveries, upgrades and write-offs | `npa_movement` | FY2025, separate amounts in ₹ crore |
+| Term-deposit funding share | `bank_funding` | FY2024 vs FY2025, four lending-bank groups |
+| Observed default rate by risk band | `default_risk_bands` | Held-out Taiwanese benchmark, five risk bands |
+| Illustrative ECL and funding stress | `stress_scenarios` | Base, adverse and severe scenarios; ₹ crore |
+| Default-model test performance | `default_model_metrics` | Held-out ROC-AUC, recall and precision |
+
+**Interpretation:** FY2025 RBI ratios are provisional; term deposits are broader than individual fixed deposits. The Taiwanese default model is an international educational benchmark, not a calibrated Indian lending model. ECL uses assumed PD, LGD and EAD on a hypothetical ₹100 crore exposure, not actual bank losses or an IFRS 9 provision. Funding shock costs are shown separately. The original RBI group repository and its dashboards remain unchanged.
+
+
 ## Interactive executive dashboard
 
 [**Open the executive dashboard**](https://shibalikdey075041.github.io/Indian-Banking-Credit-Risk-Analytics/) · [Standalone HTML](index.html) · [Dashboard documentation](executive_dashboard_report.md)
